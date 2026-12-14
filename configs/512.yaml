@@ -1,0 +1,25 @@
+seed: 42
+data:
+  root: /path/to/dataset
+  num_workers: 4
+model:
+  pretrained_npz: weights/R50+ViT-B_16.npz
+training:
+  epochs: 200
+  global_batch_size: 8
+  micro_batch_per_gpu: 1
+  lr: 0.01
+  momentum: 0.9
+  weight_decay: 0.0001
+  poly_power: 0.9
+  eval_interval: 25
+  save_interval: 1
+  save_dir: work_dirs/gled_512
+  resume: ''
+evaluation:
+  checkpoint: /path/to/best.pth
+  predictions_dir: work_dirs/gled_512/predictions
+  metrics_file: work_dirs/gled_512/metrics.json
+render:
+  input_dir: work_dirs/gled_512/predictions
+  output_dir: work_dirs/gled_512/rendered
