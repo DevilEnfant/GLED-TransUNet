@@ -140,8 +140,8 @@ The trained GLED-TransUNet checkpoint for 512 × 512 input resolution can be obt
 
 | Download Source | Link | Access Code |
 |:---:|:---:|:---:|
-| Google Drive | [Coming Soon](YOUR_GOOGLE_DRIVE_URL) | - |
-| Baidu Netdisk | [Coming Soon](YOUR_BAIDU_NETDISK_URL) | TBD |
+| Google Drive | [Download](https://drive.google.com/file/d/15jy87DGArFpx4kmS-6drewHnPXzjWO54/view?usp=sharing) | - |
+| Baidu Netdisk | [Download](https://pan.baidu.com/s/1ClKFafeOxsn1Y-jXTSpglQ) | gled |
 
 Place the downloaded checkpoint at `path/to/pretrained.pth`, or use another path and update the evaluation configuration accordingly. Use a full-model 512 × 512 checkpoint with all three proposed modules enabled.
 
