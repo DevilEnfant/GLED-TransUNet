@@ -228,15 +228,14 @@ If you find this work useful in your research, please cite our paper:
 
 ```bibtex
 @article{WANG2026102832,
-    title = {Learning to Segment Branches of Xanthoceras sorbifolium Trees for Spring Pruning},
+    title   = {Learning to Segment Branches of Xanthoceras sorbifolium Trees for Spring Pruning},
     journal = {Smart Agricultural Technology},
-    pages = {102832},
-    year = {2026},
-    issn = {2772-3755},
-    doi = {https://doi.org/10.1016/j.atech.2026.102832},
-    url = {https://www.sciencedirect.com/science/article/pii/S2772375526010555},
-    author = {Yucheng Wang and Shiyu Mi and Fang Li and Tongxuan Fu and Jianjun He},
-    keywords = {Smart agriculture, Plant phenotype, , Spring pruning, Branch segmentation}
+    pages   = {102832},
+    year    = {2026},
+    issn    = {2772-3755},
+    doi     = {https://doi.org/10.1016/j.atech.2026.102832},
+    url     = {https://www.sciencedirect.com/science/article/pii/S2772375526010555},
+    author  = {Yucheng Wang and Shiyu Mi and Fang Li and Tongxuan Fu and Jianjun He},
 }
 ```
 
